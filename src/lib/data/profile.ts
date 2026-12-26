@@ -27,21 +27,20 @@ export interface ProjectItem {
 }
 
 export const profile = {
-	name: 'Bagas Satria Pambudi',
-	role: 'Web Developer · Privacy-First Browser Tools',
+	name: 'Pambudi',
+	role: 'Software Engineer · Fullstack Developer',
 	tagline:
-		'Building fast, client-side web apps that process files directly in your browser with zero server uploads.',
-	availability: 'Open to collaborate & freelance',
-	email: 'you@example.com', // TODO: pertahankan email asli kamu
-	siteUrl: 'https://bgst-p.github.io' // TODO: sesuaikan jika URL berbeda
+		'"I Build fast performing applications that even the blink of your eyes can’t keep up."',
+	availability: 'Open to collaborate',
+	siteUrl: 'https://bgst-p.github.io' 
 };
 
 export const socialLinks: readonly SocialLink[] = [
 	{
-		id: 'github',
-		label: 'GitHub',
-		subtitle: 'github.com/bgst-p',
-		href: 'https://github.com/bgst-p',
+		id: 'instagram',
+		label: 'Instagram',
+		subtitle: '@bgst_dlsoon', // TODO: ganti dengan username Instagram kamu
+		href: 'https://www.instagram.com/bgst_dlsoon/', // TODO: ganti dengan URL Instagram kamu
 		external: true
 	},
 	{
@@ -52,19 +51,12 @@ export const socialLinks: readonly SocialLink[] = [
 		external: true
 	},
 	{
-		id: 'instagram',
-		label: 'Instagram',
-		subtitle: '@USERNAME_KAMU', // TODO: ganti dengan username Instagram kamu
-		href: 'https://www.instagram.com/USERNAME_KAMU/', // TODO: ganti dengan URL Instagram kamu
+		id: 'github',
+		label: 'GitHub',
+		subtitle: 'github.com/bgst-p',
+		href: 'https://github.com/bgst-p',
 		external: true
 	},
-	{
-		id: 'email',
-		label: 'Email',
-		subtitle: profile.email,
-		href: `mailto:${profile.email}`,
-		external: false
-	}
 ];
 
 export const projects: readonly ProjectItem[] = [
@@ -73,7 +65,7 @@ export const projects: readonly ProjectItem[] = [
 		title: 'Mini Media Converter',
 		shortTagline: 'Trim, compress MP4, convert WebM/GIF, and extract audio via FFmpeg.wasm',
 		category: 'tool',
-		badge: 'FFMPEG WASM',
+		badge: 'WASM',
 		description:
 			'Client-side video and audio converter powered by self-hosted FFmpeg.wasm with multi-threaded SharedArrayBuffer support (COOP/COEP) and automatic single-thread fallback.',
 		highlights: [
@@ -127,7 +119,7 @@ export const projects: readonly ProjectItem[] = [
 		title: 'Local Data Studio',
 		shortTagline: 'In-browser CSV, Excel, and SQLite workbench with SQL playground & charts',
 		category: 'tool',
-		badge: 'DATA TOOL',
+		badge: 'WASM',
 		description:
 			'Privacy-first, in-browser CSV, Excel, and SQLite workbench featuring one-click data cleaning, an SQL playground, virtual table rendering, and instant charts.',
 		highlights: [
@@ -142,7 +134,7 @@ export const projects: readonly ProjectItem[] = [
 	},
 	{
 		id: 'webp-image-converter',
-		title: 'WebP Image Converter WASM',
+		title: 'WebP Image Converter',
 		shortTagline: 'Batch convert and resize images to WebP locally with WebAssembly',
 		category: 'tool',
 		badge: 'WASM',
