@@ -318,7 +318,7 @@
 							<div class="min-w-0">
 								<div class="flex flex-wrap items-center gap-2">
 									<span class="text-sm font-semibold text-slate-800">
-										Project (Web Tools)
+										Fun Project (Web Tools)
 									</span>
 									<span
 										class="inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-[10px] font-medium text-slate-500 ring-1 ring-inset ring-slate-200/80 tabular-nums"
