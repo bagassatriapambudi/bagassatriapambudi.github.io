@@ -404,6 +404,24 @@
 												<rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
 												<path d="M7 11V7a5 5 0 0 1 10 0v4" />
 											</svg>
+										{:else if project.id === 'safehex'}
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.9"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												class="h-4 w-4"
+											>
+												<rect x="14" y="14" width="4" height="6" rx="2" />
+												<rect x="6" y="4" width="4" height="6" rx="2" />
+												<path d="M6 20h4" />
+												<path d="M14 10h4" />
+												<path d="M6 14h2v6" />
+												<path d="M14 4h2v6" />
+											</svg>
 										{:else if project.id === 'pdf-toolkit'}
 											<svg
 												xmlns="http://www.w3.org/2000/svg"
@@ -437,6 +455,42 @@
 												<path d="M13 17V5" />
 												<path d="M8 17v-3" />
 											</svg>
+										{:else if project.id === 'local-ocr'}
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.9"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												class="h-4 w-4"
+											>
+												<path d="M3 7V5a2 2 0 0 1 2-2h2" />
+												<path d="M17 3h2a2 2 0 0 1 2 2v2" />
+												<path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+												<path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+												<path d="M7 8h8" />
+												<path d="M7 12h10" />
+												<path d="M7 16h6" />
+											</svg>
+										{:else if project.id === 'idphotosheet'}
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.9"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												class="h-4 w-4"
+											>
+												<rect x="2" y="5" width="20" height="14" rx="2" />
+												<circle cx="9" cy="11" r="2" />
+												<path d="M6.17 15a3 3 0 0 1 5.66 0" />
+												<path d="M15 10h4" />
+												<path d="M15 14h3" />
+											</svg>
 										{:else if project.id === 'webp-image-converter'}
 											<svg
 												xmlns="http://www.w3.org/2000/svg"
@@ -451,6 +505,20 @@
 												<rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
 												<circle cx="9" cy="9" r="2" />
 												<path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+											</svg>
+										{:else if project.id === 'subtitle-syncer-editor'}
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.9"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												class="h-4 w-4"
+											>
+												<rect width="18" height="14" x="3" y="5" rx="2" ry="2" />
+												<path d="M7 15h4M15 15h2M7 11h2M13 11h4" />
 											</svg>
 										{:else}
 											<svg

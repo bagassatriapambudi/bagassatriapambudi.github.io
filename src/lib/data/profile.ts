@@ -32,7 +32,7 @@ export const profile = {
 	tagline:
 		'"I Build fast performing applications that even the blink of your eyes can’t keep up."',
 	availability: 'Open to collaborate',
-	siteUrl: 'https://bgst-p.github.io' 
+	siteUrl: 'https://bgst-p.github.io'
 };
 
 export const socialLinks: readonly SocialLink[] = [
@@ -56,7 +56,7 @@ export const socialLinks: readonly SocialLink[] = [
 		subtitle: 'github.com/bgst-p',
 		href: 'https://github.com/bgst-p',
 		external: true
-	},
+	}
 ];
 
 export const projects: readonly ProjectItem[] = [
@@ -69,11 +69,11 @@ export const projects: readonly ProjectItem[] = [
 		description:
 			'Client-side video and audio converter powered by self-hosted FFmpeg.wasm with multi-threaded SharedArrayBuffer support (COOP/COEP) and automatic single-thread fallback.',
 		highlights: [
-			'5 workflows: Trim (stream copy or re-encode), Compress MP4, Convert WebM, Video to GIF, and Audio Export',
-			'Multi-threaded @ffmpeg/core-mt via cross-origin isolation with automatic fallback to single-thread core',
-			'Self-hosted WASM assets copied on build to keep the Git repository lightweight with zero CDN dependencies'
+			'5 workflows: Trim/Clip (stream copy or re-encode), Compress MP4, Convert WebM, Video to GIF (palettegen + paletteuse), and Audio Export (MP3/M4A/WAV)',
+			'Multi-threaded @ffmpeg/core-mt via cross-origin isolation with automatic fallback to single-thread @ffmpeg/core',
+			'Self-hosted copy-on-build WASM assets, collapsible FFmpeg logs, instant termination cancel, and automatic MEMFS cleanup'
 		],
-		tech: ['Svelte 5', 'TypeScript', 'Tailwind CSS', 'FFmpeg.wasm', 'SharedArrayBuffer'],
+		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'FFmpeg.wasm', 'SharedArrayBuffer'],
 		liveUrl: 'https://minimediaconverter.netlify.app/',
 		repoUrl: 'https://github.com/bgst-p/Mini-Media-Converter',
 		privacyNote: '100% local processing · Zero uploads'
@@ -81,35 +81,70 @@ export const projects: readonly ProjectItem[] = [
 	{
 		id: 'zk-file-encryptor',
 		title: 'Zero-Knowledge File Encryptor',
-		shortTagline: 'AES-256-GCM file encryption with custom .zkenc format and encrypted metadata',
+		shortTagline: 'Chunked AES-256-GCM encryption with .zkenc v1 format & multi-file ZIP bundling',
 		category: 'tool',
 		badge: 'WEB CRYPTO',
 		description:
-			'Local-only file encryptor built with the native Web Crypto API (AES-256-GCM and PBKDF2-SHA256), Web Workers, and fflate using a custom .zkenc format with encrypted metadata.',
+			'Local-only file and multi-file ZIP encryptor powered by the native Web Crypto API (PBKDF2-SHA256 + chunked AES-256-GCM), Web Workers, and streaming fflate bundling.',
 		highlights: [
-			'Client-side AES-256-GCM authenticated encryption paired with PBKDF2-SHA256 key derivation',
-			'Custom .zkenc format storing encrypted file metadata independently from server hosting',
-			'Non-blocking processing inside Web Workers with archive support via fflate'
+			'Auto-detects encrypt or decrypt from the first 44-byte ZKENC header via File.slice() with a safe read-only header inspector',
+			'PBKDF2-SHA256 (600,000 iterations, 16-byte salt) paired with 4 MiB AES-256-GCM chunks, 50-byte AAD tamper protection, and encrypted metadata',
+			'Automatic level-0 ZIP bundling for multiple files via fflate, CSPRNG password/passphrase generator, and anonymized outer filenames'
 		],
-		tech: ['Svelte 5', 'TypeScript', 'Tailwind CSS', 'Web Crypto API', 'Web Workers', 'fflate'],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'Web Crypto API',
+			'Web Workers',
+			'fflate'
+		],
 		liveUrl: 'https://zeroknowledgefileencryptor.netlify.app/',
 		repoUrl: 'https://github.com/bgst-p/Zero-Knowledge-File-Encryptor',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
+		id: 'safehex',
+		title: 'SafeHex',
+		shortTagline: 'Read-only archive, binary & hex inspector with entropy, parsers & risk checks',
+		category: 'tool',
+		badge: 'READ-ONLY',
+		description:
+			'Privacy-first archive, binary, and hex inspector running read-only in a Web Worker. Inspect suspicious ZIPs without auto-extracting, verify magic bytes, parse headers, and browse huge binaries.',
+		highlights: [
+			'Header-only ZIP/JAR/APK/DOCX/XLSX inspection flagging Zip-Slip & zip bombs, plus opt-in single-entry extraction (100 MiB cap, CRC-32 check)',
+			'Magic byte matching, toggleable SHA-256/SHA-1 hashes, and read-only header parsers (.zkenc v1, PE/COFF, ELF, WASM, SQLite 3, PNG IHDR)',
+			'Virtualized 4 KiB paged hex grid (File.slice()), wildcard hex/UTF-8 search, Shannon entropy map, strings extraction, and JSON/MD report export'
+		],
+		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Web Workers', 'DataView API'],
+		liveUrl: 'https://safehex.netlify.app/',
+		repoUrl: 'https://github.com/bgst-p/SafeHex',
+		privacyNote: '100% local · Read-only, zero auto-extract'
+	},
+	{
 		id: 'pdf-toolkit',
 		title: 'PDF Toolkit',
-		shortTagline: 'Merge, split, rotate, reorder PDF pages, and convert images to PDF',
+		shortTagline: 'Merge, split to ZIP, rotate, reorder PDF pages, and convert images to PDF',
 		category: 'tool',
 		badge: 'WEB WORKER',
 		description:
-			'Client-side PDF and Image-to-PDF toolkit to merge, split, rotate, reorder pages, and convert images directly in the browser with zero server uploads.',
+			'Unified client-side PDF and Image-to-PDF workbench powered by pdf-lib, self-hosted pdfjs-dist, fflate, and Web Workers—zero server uploads and zero external CDN requests.',
 		highlights: [
-			'Merge, split, rotate, and reorder PDF pages in one clean workspace',
-			'Convert image files into PDF documents locally without sending files online',
-			'Offloads heavy document tasks to Web Workers for responsive interaction'
+			'Unified PDF + image grid (merge, reorder, rotate, extract) and flexible split-to-ZIP (1 Page/PDF, Every N Pages, or Custom Ranges)',
+			'Image-to-PDF with EXIF orientation fix, magic-byte preservation, layout settings, and Compact (1600px JPEG) vs Original quality toggle',
+			'Self-hosted pdf.worker.min.mjs and non-blocking Web Worker processing to keep previews and exports responsive'
 		],
-		tech: ['Svelte 5', 'SvelteKit', 'TypeScript', 'Tailwind CSS', 'Web Workers'],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'pdf-lib',
+			'pdfjs-dist',
+			'fflate',
+			'Web Workers'
+		],
 		liveUrl: 'https://pdftoolkitwebworker.netlify.app/',
 		repoUrl: 'https://github.com/bgst-p/Pdf-Toolkit',
 		privacyNote: '100% local processing · Zero uploads'
@@ -121,33 +156,113 @@ export const projects: readonly ProjectItem[] = [
 		category: 'tool',
 		badge: 'WASM',
 		description:
-			'Privacy-first, in-browser CSV, Excel, and SQLite workbench featuring one-click data cleaning, an SQL playground, virtual table rendering, and instant charts.',
+			'Privacy-first CSV, Excel, and SQLite workbench powered by sql.js (WASM), PapaParse, SheetJS, and Chart.js inside a Web Worker with zero server uploads.',
 		highlights: [
-			'Inspect CSV, Excel, and SQLite datasets privately inside the browser',
-			'One-click data cleaning helpers paired with an interactive SQL playground',
-			'Virtual table view and instant chart visualization for quick exploration'
+			'Multi-format import (CSV/TSV/TXT, multi-sheet Excel, SQLite) with leading-zero/long-ID TEXT preservation and built-in sample tables',
+			'Virtual scrolling table (5,000-row preview, filter syntax, 3-state sort), one-click data cleaner, and SQL playground (JOIN, GROUP BY, Ctrl+Enter)',
+			'Interactive Chart.js visualizations (Bar, Line/Area, Pie, Doughnut, Scatter + PNG export) and .csv, .xlsx, .json, or .sqlite exports'
 		],
-		tech: ['TypeScript', 'CSV / Excel', 'SQLite', 'Charts', 'Client-Side'],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'sql.js',
+			'PapaParse',
+			'SheetJS',
+			'Chart.js',
+			'Web Workers'
+		],
 		liveUrl: 'https://localdatastudio.netlify.app/',
 		repoUrl: 'https://github.com/bgst-p/Local-Data-Studio',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
-		id: 'webp-image-converter',
-		title: 'WebP Image Converter',
-		shortTagline: 'Batch convert and resize images to WebP locally with WebAssembly',
+		id: 'local-ocr',
+		title: 'Local OCR — Image to Text',
+		shortTagline: 'Extract editable text from images, camera & multi-page PDFs via Tesseract WASM',
 		category: 'tool',
 		badge: 'WASM',
 		description:
-			'Fast, 100% client-side batch WebP image converter powered by WebAssembly and Web Workers. Convert, resize, and download images privately with zero server uploads.',
+			'Client-side OCR workbench using tesseract.js (WASM) and pdfjs-dist to recognize text from screenshots, receipts, webcam captures, and multi-page PDFs directly in browser memory.',
 		highlights: [
-			'Batch image conversion and resizing directly inside the browser',
-			'Powered by WebAssembly and Web Workers to keep the UI smooth',
-			'Zero server uploads—ideal for quick privacy-safe asset optimization'
+			'Batch queue supporting upload, drag-drop, Ctrl+V paste, webcam capture, and multi-page PDF rendering with default Indonesian + English OCR',
+			'Preprocessing presets (Document, Receipt, Dark Mode), deskew, Otsu auto-threshold, ROI cropping, and word-level confidence highlights',
+			'40-step Undo/Redo, one-click cleanup, Regex Find & Replace, auto entity extraction, and export to TXT, MD, JSON, TSV, hOCR, or Searchable PDF'
 		],
-		tech: ['WebAssembly', 'Web Workers', 'Batch Processing', 'WebP', 'Client-Side'],
+		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'tesseract.js', 'pdfjs-dist'],
+		liveUrl: 'https://localocrimagetotext.netlify.app/',
+		repoUrl: 'https://github.com/bgst-p/Local-OCR-Image-to-Text',
+		privacyNote: '100% local OCR · Zero file uploads'
+	},
+	{
+		id: 'idphotosheet',
+		title: 'IDPhotoSheet',
+		shortTagline: 'Biometric ID photo maker, hair edge matting & exact-scale 300 DPI print sheets',
+		category: 'tool',
+		badge: 'CANVAS',
+		description:
+			'Zero-dependency ID and passport photo maker built with the HTML5 Canvas API and a custom PDF 1.4 writer—crop to exact millimeter sizes, replace backgrounds, and print at true scale.',
+		highlights: [
+			'Indonesian & international presets (2×3, 3×4, 4×6 cm, 35×45 mm, 2×2 in, custom mm), webcam/clipboard input, biometric guides, and DPI indicator',
+			'Studio background replacement with two-sided hair edge matting, halo defringe, color grading, and non-destructive manual touch-up brush',
+			'Mix-and-match print sheet packing (4R, 5R, A6–A4, Letter, custom) exported at exact millimeter scale via a native PDF 1.4 writer (150–450 DPI)'
+		],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'HTML5 Canvas API',
+			'PDF 1.4 Writer'
+		],
+		liveUrl: 'https://idphotosheet.netlify.app/',
+		repoUrl: 'https://github.com/bgst-p/IDPhotoSheet',
+		privacyNote: '100% local processing · Zero uploads'
+	},
+	{
+		id: 'webp-image-converter',
+		title: 'WebP Image Converter',
+		shortTagline: 'Batch convert and resize images to WebP locally with @jsquash/webp WASM',
+		category: 'tool',
+		badge: 'WASM',
+		description:
+			'Fast, client-side batch image converter powered by @jsquash/webp (libwebp WASM), OffscreenCanvas, Web Workers, and fflate for private asset optimization including Safari/iOS.',
+		highlights: [
+			'Native-speed WebAssembly libwebp encoding via @jsquash/webp for consistent compression across modern browsers',
+			'Quality tuning (1%–100% + presets) and resizing by original size, percentage, or custom dimensions with aspect-ratio lock & upscale protection',
+			'Non-blocking Web Worker pipeline using OffscreenCanvas, zero-copy ArrayBuffer transfers, and batch .ZIP download via fflate'
+		],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'@jsquash/webp',
+			'OffscreenCanvas',
+			'fflate',
+			'Web Workers'
+		],
 		liveUrl: 'https://webpimageconverterwasm.netlify.app/',
 		repoUrl: 'https://github.com/bgst-p/WebP-Image-Converter-WASM',
+		privacyNote: '100% local processing · Zero uploads'
+	},
+	{
+		id: 'subtitle-syncer-editor',
+		title: 'Subtitle Syncer & Editor',
+		shortTagline: 'Edit & sync .srt/.vtt subtitles on a live Web Audio waveform with QA checks',
+		category: 'tool',
+		badge: 'WEB AUDIO',
+		description:
+			'Client-side subtitle editor and timing synchronizer powered by the Web Audio API. Shift timings, fix linear drift, drag cues on a waveform, run Regex find & replace, and export .srt or .vtt.',
+		highlights: [
+			'Local video/audio preview with live subtitle overlay, playback speed controls, and interactive Web Audio waveform cue dragging',
+			'Global ms shift, two-point linear drift correction, FPS conversion (23.976/24/25/29.97), and Regex Find & Replace',
+			'One-click cleanup, configurable QA checks (overlap, duration, CPS, CPL, lines), 50-step Undo/Redo, progressive rendering, and keyboard shortcuts'
+		],
+		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Web Audio API', 'HTML5 Media'],
+		liveUrl: 'https://subtitlesyncereditor.netlify.app/',
+		repoUrl: 'https://github.com/bgst-p/Subtitle-Syncer-Editor',
 		privacyNote: '100% local processing · Zero uploads'
 	}
 ];
