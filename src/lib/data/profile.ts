@@ -111,7 +111,7 @@ export const projects: readonly ProjectItem[] = [
 		category: 'tool',
 		badge: 'READ-ONLY',
 		description:
-			'Privacy-first archive, binary, and hex inspector running read-only in a Web Worker. Inspect suspicious ZIPs without auto-extracting, verify magic bytes, parse headers, and browse huge binaries.',
+			'Archive, binary, and hex inspector running read-only in a Web Worker. Inspect suspicious ZIPs without auto-extracting, verify magic bytes, parse headers, and browse huge binaries.',
 		highlights: [
 			'Header-only ZIP/JAR/APK/DOCX/XLSX inspection flagging Zip-Slip & zip bombs, plus opt-in single-entry extraction (100 MiB cap, CRC-32 check)',
 			'Magic byte matching, toggleable SHA-256/SHA-1 hashes, and read-only header parsers (.zkenc v1, PE/COFF, ELF, WASM, SQLite 3, PNG IHDR)',
@@ -156,7 +156,7 @@ export const projects: readonly ProjectItem[] = [
 		category: 'tool',
 		badge: 'WASM',
 		description:
-			'Privacy-first CSV, Excel, and SQLite workbench powered by sql.js (WASM), PapaParse, SheetJS, and Chart.js inside a Web Worker with zero server uploads.',
+			'CSV, Excel, and SQLite workbench powered by sql.js (WASM), PapaParse, SheetJS, and Chart.js inside a Web Worker with zero server uploads.',
 		highlights: [
 			'Multi-format import (CSV/TSV/TXT, multi-sheet Excel, SQLite) with leading-zero/long-ID TEXT preservation and built-in sample tables',
 			'Virtual scrolling table (5,000-row preview, filter syntax, 3-state sort), one-click data cleaner, and SQL playground (JOIN, GROUP BY, Ctrl+Enter)',
@@ -202,7 +202,7 @@ export const projects: readonly ProjectItem[] = [
 		category: 'tool',
 		badge: 'CANVAS',
 		description:
-			'Zero-dependency ID and passport photo maker built with the HTML5 Canvas API and a custom PDF 1.4 writer—crop to exact millimeter sizes, replace backgrounds, and print at true scale.',
+			'ID and passport photo maker built with the HTML5 Canvas API and a custom PDF 1.4 writer—crop to exact millimeter sizes, replace backgrounds, and print at true scale.',
 		highlights: [
 			'Indonesian & international presets (2×3, 3×4, 4×6 cm, 35×45 mm, 2×2 in, custom mm), webcam/clipboard input, biometric guides, and DPI indicator',
 			'Studio background replacement with two-sided hair edge matting, halo defringe, color grading, and non-destructive manual touch-up brush',
