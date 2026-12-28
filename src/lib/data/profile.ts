@@ -32,7 +32,7 @@ export const profile = {
 	tagline:
 		'"I Build fast performing applications that even the blink of your eyes can’t keep up."',
 	availability: 'Open to collaborate',
-	siteUrl: 'https://bgst-p.github.io'
+	siteUrl: 'https://bagassatriapambudi.github.io/'
 };
 
 export const socialLinks: readonly SocialLink[] = [
@@ -53,8 +53,8 @@ export const socialLinks: readonly SocialLink[] = [
 	{
 		id: 'github',
 		label: 'GitHub',
-		subtitle: 'github.com/bgst-p',
-		href: 'https://github.com/bgst-p',
+		subtitle: 'github.com/bagassatriapambudi',
+		href: 'https://github.com/bagassatriapambudi',
 		external: true
 	}
 ];
@@ -75,7 +75,7 @@ export const projects: readonly ProjectItem[] = [
 		],
 		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'FFmpeg.wasm', 'SharedArrayBuffer'],
 		liveUrl: 'https://minimediaconverter.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Mini-Media-Converter',
+		repoUrl: 'https://github.com/bagassatriapambudi/Mini-Media-Converter',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -101,7 +101,7 @@ export const projects: readonly ProjectItem[] = [
 			'fflate'
 		],
 		liveUrl: 'https://zeroknowledgefileencryptor.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Zero-Knowledge-File-Encryptor',
+		repoUrl: 'https://github.com/bagassatriapambudi/Zero-Knowledge-File-Encryptor',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -119,7 +119,7 @@ export const projects: readonly ProjectItem[] = [
 		],
 		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Web Workers', 'DataView API'],
 		liveUrl: 'https://safehex.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/SafeHex',
+		repoUrl: 'https://github.com/bagassatriapambudi/SafeHex',
 		privacyNote: '100% local · Read-only, zero auto-extract'
 	},
 	{
@@ -146,7 +146,7 @@ export const projects: readonly ProjectItem[] = [
 			'Web Workers'
 		],
 		liveUrl: 'https://pdftoolkitwebworker.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Pdf-Toolkit',
+		repoUrl: 'https://github.com/bagassatriapambudi/Pdf-Toolkit',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -174,7 +174,7 @@ export const projects: readonly ProjectItem[] = [
 			'Web Workers'
 		],
 		liveUrl: 'https://localdatastudio.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Local-Data-Studio',
+		repoUrl: 'https://github.com/bagassatriapambudi/Local-Data-Studio',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -192,7 +192,7 @@ export const projects: readonly ProjectItem[] = [
 		],
 		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'tesseract.js', 'pdfjs-dist'],
 		liveUrl: 'https://localocrimagetotext.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Local-OCR-Image-to-Text',
+		repoUrl: 'https://github.com/bagassatriapambudi/Local-OCR-Image-to-Text',
 		privacyNote: '100% local OCR · Zero file uploads'
 	},
 	{
@@ -217,7 +217,7 @@ export const projects: readonly ProjectItem[] = [
 			'PDF 1.4 Writer'
 		],
 		liveUrl: 'https://idphotosheet.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/IDPhotoSheet',
+		repoUrl: 'https://github.com/bagassatriapambudi/IDPhotoSheet',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -244,7 +244,7 @@ export const projects: readonly ProjectItem[] = [
 			'Web Workers'
 		],
 		liveUrl: 'https://webpimageconverterwasm.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/WebP-Image-Converter-WASM',
+		repoUrl: 'https://github.com/bagassatriapambudi/WebP-Image-Converter-WASM',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
@@ -262,7 +262,7 @@ export const projects: readonly ProjectItem[] = [
 		],
 		tech: ['SvelteKit', 'Svelte 5', 'TypeScript', 'Tailwind CSS', 'Web Audio API', 'HTML5 Media'],
 		liveUrl: 'https://subtitlesyncereditor.netlify.app/',
-		repoUrl: 'https://github.com/bgst-p/Subtitle-Syncer-Editor',
+		repoUrl: 'https://github.com/bagassatriapambudi/Subtitle-Syncer-Editor',
 		privacyNote: '100% local processing · Zero uploads'
 	}
 ];
