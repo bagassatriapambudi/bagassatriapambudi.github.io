@@ -2,7 +2,7 @@
 
 A single-column personal "Linktree-plus" portfolio and links page built with **SvelteKit (Svelte 5 Runes)**, **TypeScript**, **Tailwind CSS**, and **`@sveltejs/adapter-static`**. Deployed automatically to **GitHub Pages** via GitHub Actions.
 
-**Live site:** [bgst-p.github.io](https://bgst-p.github.io/)
+**Live site:** [bagassatriapambudi.github.io](https://bagassatriapambudi.github.io/)
 
 ## Features
 
