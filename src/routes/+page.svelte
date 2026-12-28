@@ -50,7 +50,7 @@
 </script>
 
 <svelte:head>
-	<title>Pambudii — Links</title>
+	<title>Pambudi — Links</title>
 	<meta name="description" content={profile.tagline} />
 	<meta property="og:type" content="website" />
 	<meta property="og:title" content="{profile.name} — Links & Projects" />
