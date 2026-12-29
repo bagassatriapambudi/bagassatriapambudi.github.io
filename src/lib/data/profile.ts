@@ -195,6 +195,33 @@ export const projects: readonly ProjectItem[] = [
 		repoUrl: 'https://github.com/bagassatriapambudi/Local-OCR-Image-to-Text',
 		privacyNote: '100% local OCR · Zero file uploads'
 	},
+		{
+		id: 'local-scanner',
+		title: 'LocalScanner',
+		shortTagline: 'Auto-detect document corners, remove shadows, scan KTP/ID cards & export true-scale PDFs',
+		category: 'tool',
+		badge: 'PURE TS',
+		description:
+			'Privacy-first document scanner, perspective rectifier, and true-scale PDF 1.4 generator built in Pure TypeScript and Web Workers.',
+		highlights: [
+			'3-strategy auto corner detection (desk flood-fill, Otsu segmentation, RGB Sobel edges) with 4-corner/edge dragging, 2.6× magnifier loupe, and 3×3 homography warp',
+			'Shadow removal via 90th-percentile background tile grid, 6 scan filters (Magic Color, Clean Color, Grayscale, Bradley–Roth B&W, Receipt, Original), and live verification watermark',
+			'True-scale PDF 1.4 & ZIP export supporting paired ISO ID-1 KTP/ID cards on A4, book spread splitting with spine overlap, F4/Folio/Letter presets, and max-KB size limits'
+		],
+		tech: [
+			'SvelteKit',
+			'Svelte 5',
+			'TypeScript',
+			'Tailwind CSS',
+			'Web Workers',
+			'OffscreenCanvas',
+			'PDF 1.4 Writer',
+			'fflate'
+		],
+		liveUrl: 'https://localscanner.netlify.app/',
+		repoUrl: 'https://github.com/bagassatriapambudi/Local-Scanner',
+		privacyNote: '100% local processing · Zero uploads'
+	},
 	{
 		id: 'idphotosheet',
 		title: 'IDPhotoSheet',

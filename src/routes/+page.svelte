@@ -376,7 +376,24 @@
 										class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-slate-500 ring-1 ring-inset ring-slate-200/70 transition group-hover:text-slate-700"
 										aria-hidden="true"
 									>
-										{#if project.id === 'mini-media-converter'}
+										{#if project.id === 'local-scanner'}
+											<svg
+												xmlns="http://www.w3.org/2000/svg"
+												viewBox="0 0 24 24"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.9"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+												class="h-4 w-4"
+											>
+												<path d="M4 8V6a2 2 0 0 1 2-2h2" />
+												<path d="M20 8V6a2 2 0 0 0-2-2h-2" />
+												<path d="M4 16v2a2 2 0 0 0 2 2h2" />
+												<path d="M20 16v2a2 2 0 0 1-2 2h-2" />
+												<path d="M7 12h10" />
+											</svg>
+										{:else if project.id === 'mini-media-converter'}
 											<svg
 												xmlns="http://www.w3.org/2000/svg"
 												viewBox="0 0 24 24"
@@ -590,3 +607,4 @@
 </div>
 
 <ProjectDrawer project={selectedProject} onclose={() => (selectedProject = null)} />
+```[cite: 49]
