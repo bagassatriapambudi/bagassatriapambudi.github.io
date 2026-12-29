@@ -244,7 +244,7 @@ export const projects: readonly ProjectItem[] = [
 			'Web Workers'
 		],
 		liveUrl: 'https://webpimageconverterwasm.netlify.app/',
-		repoUrl: 'https://github.com/bagassatriapambudi/WebP-Image-Converter-WASM',
+		repoUrl: 'https://github.com/bagassatriapambudi/WebP-Image-Converter',
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
