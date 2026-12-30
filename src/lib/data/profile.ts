@@ -39,8 +39,8 @@ export const socialLinks: readonly SocialLink[] = [
 	{
 		id: 'instagram',
 		label: 'Instagram',
-		subtitle: '@bgst_dlsoon', // TODO: ganti dengan username Instagram kamu
-		href: 'https://www.instagram.com/bgst_dlsoon/', // TODO: ganti dengan URL Instagram kamu
+		subtitle: '@bgst_dlsoon',
+		href: 'https://www.instagram.com/bgst_dlsoon/',
 		external: true
 	},
 	{
