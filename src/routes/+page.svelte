@@ -607,4 +607,3 @@
 </div>
 
 <ProjectDrawer project={selectedProject} onclose={() => (selectedProject = null)} />
-```[cite: 49]
