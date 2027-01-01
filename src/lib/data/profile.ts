@@ -79,31 +79,32 @@ export const projects: readonly ProjectItem[] = [
 		privacyNote: '100% local processing · Zero uploads'
 	},
 	{
-		id: 'zk-file-encryptor',
-		title: 'Zero-Knowledge File Encryptor',
-		shortTagline: 'Chunked AES-256-GCM encryption with .zkenc v1 format & multi-file ZIP bundling',
-		category: 'tool',
-		badge: 'WEB CRYPTO',
-		description:
-			'Local-only file and multi-file ZIP encryptor powered by the native Web Crypto API (PBKDF2-SHA256 + chunked AES-256-GCM), Web Workers, and streaming fflate bundling.',
-		highlights: [
-			'Auto-detects encrypt or decrypt from the first 44-byte ZKENC header via File.slice() with a safe read-only header inspector',
-			'PBKDF2-SHA256 (600,000 iterations, 16-byte salt) paired with 4 MiB AES-256-GCM chunks, 50-byte AAD tamper protection, and encrypted metadata',
-			'Automatic level-0 ZIP bundling for multiple files via fflate, CSPRNG password/passphrase generator, and anonymized outer filenames'
-		],
-		tech: [
-			'SvelteKit',
-			'Svelte 5',
-			'TypeScript',
-			'Tailwind CSS',
-			'Web Crypto API',
-			'Web Workers',
-			'fflate'
-		],
-		liveUrl: 'https://zeroknowledgefileencryptor.netlify.app/',
-		repoUrl: 'https://github.com/bagassatriapambudi/Zero-Knowledge-File-Encryptor',
-		privacyNote: '100% local processing · Zero uploads'
-	},
+	id: 'zk-file-encryptor',
+	title: 'Zero-Knowledge File Encryptor',
+	shortTagline: 'Chunked AES-256-GCM file & folder encryptor (.zkenc v1) with integrity verification',
+	category: 'tool',
+	badge: 'WEB CRYPTO',
+	description:
+		'Local-only file and nested-folder ZIP encryptor powered by the native Web Crypto API (configurable PBKDF2-SHA256 + chunked AES-256-GCM), Web Workers, and streaming fflate bundling with encrypted notes, integrity-only verification, and local SHA-256 checksums.',
+	highlights: [
+		'Auto-detects encrypt or decrypt from the first 44-byte ZKENC header via File.slice() with a read-only header inspector (including 4-byte salt prefix) and recursive folder drop support',
+		'Configurable PBKDF2-SHA256 (300k–2M presets, 600k default) and AES-256-GCM chunks (1–16 MiB, 4 MiB default) with 50-byte AAD, optional encrypted notes, Verify Integrity Only mode, and local SHA-256 checksums',
+		'Level-0 fflate ZIP bundling with Zip-Slip path sanitization, customizable CSPRNG password & 512-word passphrase generator, anonymized outer filenames, and opt-in safe previews (≤ 5 MiB, blocks HTML/SVG)'
+	],
+	tech: [
+		'SvelteKit',
+		'Svelte 5',
+		'TypeScript',
+		'Tailwind CSS',
+		'Web Crypto API',
+		'Web Workers',
+		'fflate'
+	],
+	liveUrl: 'https://zeroknowledgefileencryptor.netlify.app/',
+	repoUrl: 'https://github.com/bagassatriapambudi/Zero-Knowledge-File-Encryptor',
+	privacyNote: '100% local processing · Zero uploads · Zero persistent storage'
+}
+,
 	{
 		id: 'safehex',
 		title: 'SafeHex',
