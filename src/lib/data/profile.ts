@@ -123,18 +123,19 @@ export const projects: readonly ProjectItem[] = [
 		repoUrl: 'https://github.com/bagassatriapambudi/SafeHex',
 		privacyNote: '100% local · Read-only, zero auto-extract'
 	},
-	{
+		{
 		id: 'pdf-toolkit',
 		title: 'PDF Toolkit',
-		shortTagline: 'Merge, split to ZIP, rotate, reorder PDF pages, and convert images to PDF',
+		shortTagline:
+			'Merge, split to ZIP, organize, watermark, number PDF pages, and convert images to PDF',
 		category: 'tool',
 		badge: 'WEB WORKER',
 		description:
-			'Unified client-side PDF and Image-to-PDF workbench powered by pdf-lib, self-hosted pdfjs-dist, fflate, and Web Workers—zero server uploads and zero external CDN requests.',
+			'Unified client-side PDF and Image-to-PDF workbench powered by pdf-lib, self-hosted pdfjs-dist, fflate, and Web Workers—complete with zoom previews, blank pages, watermarks, page numbers, metadata, and zero server uploads.',
 		highlights: [
-			'Unified PDF + image grid (merge, reorder, rotate, extract) and flexible split-to-ZIP (1 Page/PDF, Every N Pages, or Custom Ranges)',
-			'Image-to-PDF with EXIF orientation fix, magic-byte preservation, layout settings, and Compact (1600px JPEG) vs Original quality toggle',
-			'Self-hosted pdf.worker.min.mjs and non-blocking Web Worker processing to keep previews and exports responsive'
+			'Unified PDF + image + blank-page grid (merge, reorder, duplicate, rotate, 25-step Undo/Redo, 1400px zoom preview) and split-to-ZIP with Odd, Even & Half-and-Half range presets',
+			'Rotation- & CropBox-aware page numbers, text watermarks, and PDF metadata, plus Image-to-PDF with EXIF fix, Grayscale (B&W), and Original / Compact (1600px) / Small (1200px) quality presets',
+			'Self-hosted pdf.worker.min.mjs and non-blocking Web Worker processing with cooperative export cancellation to keep large previews and exports responsive'
 		],
 		tech: [
 			'SvelteKit',
